@@ -12,7 +12,7 @@
      "what": "ChatGPT-style web app for local and cloud models: chats, files, voice, web search",
      "local": true,
      "stars": 160826,
-     "pushed_at": "2026-12-11",
+     "pushed_at": "2026-12-07",
      "license": "",
      "archived": false
     },
@@ -39,7 +39,7 @@
      "what": "Desktop app that runs models fully offline",
      "local": true,
      "stars": 46611,
-     "pushed_at": "2026-11-23",
+     "pushed_at": "2026-11-18",
      "license": "",
      "archived": false
     },
@@ -145,7 +145,7 @@
      "what": "Autocomplete and chat in VS Code and JetBrains with any model",
      "local": true,
      "stars": 36655,
-     "pushed_at": "2026-12-09",
+     "pushed_at": "2026-07-21",
      "license": "Apache-2.0",
      "archived": false
     },
@@ -180,7 +180,7 @@
      "what": "Research agent that fixes real GitHub issues on its own",
      "local": true,
      "stars": 20967,
-     "pushed_at": "2026-12-08",
+     "pushed_at": "2026-07-16",
      "license": "MIT",
      "archived": false
     }
@@ -214,7 +214,7 @@
      "repo": "firecrawl/open-lovable",
      "what": "Clone and rebuild any website as a React app",
      "local": false,
-     "stars": 29055,
+     "stars": 29056,
      "pushed_at": "2026-10-09",
      "license": "MIT",
      "archived": false
@@ -320,7 +320,7 @@
      "repo": "openclaw/openclaw",
      "what": "Personal assistant agent you run yourself and talk to from your chat apps",
      "local": true,
-     "stars": 396016,
+     "stars": 396015,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -330,7 +330,7 @@
      "what": "Open take on Manus: an agent that plans and runs multi-step tasks",
      "local": true,
      "stars": 59102,
-     "pushed_at": "2026-11-02",
+     "pushed_at": "2026-08-16",
      "license": "MIT",
      "archived": false
     },
@@ -356,7 +356,7 @@
      "what": "Let any model click, type and browse websites for you",
      "local": true,
      "stars": 123243,
-     "pushed_at": "2026-12-11",
+     "pushed_at": "2026-12-09",
      "license": "MIT",
      "archived": false
     },
@@ -481,7 +481,7 @@
      "what": "Ask questions about your documents, 100% offline",
      "local": true,
      "stars": 57678,
-     "pushed_at": "2026-12-08",
+     "pushed_at": "2026-12-03",
      "license": "Apache-2.0",
      "archived": false
     },
@@ -490,7 +490,7 @@
      "what": "Clean RAG app to chat with your files",
      "local": true,
      "stars": 25959,
-     "pushed_at": "2026-07-14",
+     "pushed_at": "2026-05-30",
      "license": "Apache-2.0",
      "archived": false
     }
@@ -534,7 +534,7 @@
      "what": "Meetily: private meeting notes with on-device transcription",
      "local": true,
      "stars": 33436,
-     "pushed_at": "2026-12-08",
+     "pushed_at": "2026-11-14",
      "license": "MIT",
      "archived": false
     },
@@ -604,7 +604,7 @@
      "what": "Midjourney-like simplicity: type a prompt, get great images",
      "local": true,
      "stars": 54095,
-     "pushed_at": "2025-12-01",
+     "pushed_at": "2025-09-02",
      "license": "GPL-3.0",
      "archived": false
     },
@@ -701,7 +701,7 @@
      "what": "Desktop app that upscales images with AI",
      "local": true,
      "stars": 54186,
-     "pushed_at": "2026-12-11",
+     "pushed_at": "2026-03-27",
      "license": "AGPL-3.0",
      "archived": false
     },
@@ -753,7 +753,7 @@
      "what": "Fast, private grammar checker that runs on your device",
      "local": true,
      "stars": 18320,
-     "pushed_at": "2026-12-11",
+     "pushed_at": "2026-12-10",
      "license": "Apache-2.0",
      "archived": false
     }
@@ -787,7 +787,7 @@
      "what": "Power-user frontend for character chat with any model",
      "local": true,
      "stars": 36660,
-     "pushed_at": "2026-12-11",
+     "pushed_at": "2026-11-19",
      "license": "AGPL-3.0",
      "archived": false
     }

@@ -344,4 +344,4 @@ Prices are the cheapest monthly individual plan when the section was added and c
 
 [CC0 1.0](LICENSE): this list is public domain. Each project keeps its own license.
 
-<p align="center"><sub>Last checked 2026-12-12. Independent list, not affiliated with any project or company.</sub></p>
+<p align="center"><sub>Last checked 2026-12-11. Independent list, not affiliated with any project or company.</sub></p>
