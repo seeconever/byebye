@@ -6,13 +6,13 @@
 <h1 align="center">Unsubscribe</h1>
 
 <p align="center">
-  <b>Cancel your AI subscriptions. Every paid AI tool has a free, open source alternative. Here are 67 of them, replacing $292/month of subscriptions.</b><br>
+  <b>Cancel your AI subscriptions. Every paid AI tool has a free, open source alternative. Here are 68 of them, replacing $292/month of subscriptions.</b><br>
   Chat, coding agents, AI search, deep research, browser agents, automation, transcription, voice, images and video. Most run on your own computer, offline.
 </p>
 
 <p align="center">
   <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a>
-  <img alt="Projects: 67" src="https://img.shields.io/badge/projects-67-111111?style=flat-square">
+  <img alt="Projects: 68" src="https://img.shields.io/badge/projects-68-111111?style=flat-square">
   <img alt="Saves $292 a month" src="https://img.shields.io/badge/saves-%24292%2Fmonth-111111?style=flat-square">
   <img alt="Updated weekly" src="https://img.shields.io/badge/updated-weekly-111111?style=flat-square">
 </p>
@@ -98,7 +98,7 @@ Read a script before you pipe it into your shell: these come from each project's
 | **ChatPDF / NotebookLM Plus** $20/mo | [ragflow](https://github.com/infiniflow/ragflow), [private-gpt](https://github.com/zylon-ai/private-gpt), [open-notebook](https://github.com/lfnovo/open-notebook) | [Chat with your documents](#instead-of-chatpdf--notebooklm-plus-20month) |
 | **Otter / Fireflies** $17/mo | [whisper](https://github.com/openai/whisper), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [meetily](https://github.com/Zackriya-Solutions/meetily) | [Transcription and meeting notes](#instead-of-otter--fireflies-17month) |
 | **ElevenLabs** $5/mo | [chatterbox](https://github.com/resemble-ai/chatterbox), [F5-TTS](https://github.com/SWivid/F5-TTS) | [Text to speech and voice cloning](#instead-of-elevenlabs-5month) |
-| **Midjourney** $10/mo | [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | [Image generation](#instead-of-midjourney-10month) |
+| **Midjourney** $10/mo | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [InvokeAI](https://github.com/invoke-ai/InvokeAI) | [Image generation](#instead-of-midjourney-10month) |
 | **Runway / Sora** $15/mo | [Wan2.2](https://github.com/Wan-Video/Wan2.2), [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo), [LTX-Video](https://github.com/Lightricks/LTX-Video) | [Video generation](#instead-of-runway--sora-15month) |
 | **remove.bg / Topaz** $9/mo | [upscayl](https://github.com/upscayl/upscayl), [rembg](https://github.com/danielgatis/rembg) | [Photo tools: background removal, upscaling, cleanup](#instead-of-removebg--topaz-9month) |
 | **Gamma** $10/mo | [presenton](https://github.com/presenton/presenton) | [Presentations](#instead-of-gamma-10month) |
@@ -116,7 +116,7 @@ _Chat with AI_
 
 | Project | Stars | What it does | Offline | License |
 |---|---|---|---|---|
-| [ollama](https://github.com/ollama/ollama) | 189.9k | Run open models on your own computer with one command | yes | MIT |
+| [ollama](https://github.com/ollama/ollama) | 190k | Run open models on your own computer with one command | yes | MIT |
 | [open-webui](https://github.com/open-webui/open-webui) | 160.8k | ChatGPT-style web app for local and cloud models: chats, files, voice, web search | yes | see repo |
 | [lobehub](https://github.com/lobehub/lobehub) | 86.6k | Agent workspace with chat, plugins and an agent market (formerly LobeChat) | yes | see repo |
 | [anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69.1k | All-in-one desktop app: chat with your documents, agents, local models | yes | MIT |
@@ -255,6 +255,7 @@ _Image generation_
 
 | Project | Stars | What it does | Offline | License |
 |---|---|---|---|---|
+| [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165.4k | The classic Stable Diffusion web UI | yes | AGPL-3.0 |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 150.9k | The most powerful node-based UI for image and video models | yes | GPL-3.0 |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29.3k | Professional creative studio for image models | yes | Apache-2.0 |
 | [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | 11k | AI image generation inside the Krita painting app | yes | GPL-3.0 |
@@ -325,7 +326,7 @@ _Build your own agents_
 
 | Project | Stars | What it does | Offline | License |
 |---|---|---|---|---|
-| [crewAI](https://github.com/crewAIInc/crewAI) | 61.7k | Teams of role-playing agents that work together | yes | MIT |
+| [crewAI](https://github.com/crewAIInc/crewAI) | 61.8k | Teams of role-playing agents that work together | yes | MIT |
 | [langgraph](https://github.com/langchain-ai/langgraph) | 46.2k | Build stateful agents as graphs | yes | MIT |
 | [agno](https://github.com/agno-agi/agno) | 43.5k | Fast framework for agents with memory, knowledge and tools | yes | Apache-2.0 |
 | [smolagents](https://github.com/huggingface/smolagents) | 30.8k | Tiny library for agents that think in code | yes | Apache-2.0 |
@@ -334,7 +335,7 @@ _Build your own agents_
 ## How projects get in
 
 - **Open source and free to run.** You can download it and run it without paying. Some need a model: a local one through [Ollama](https://github.com/ollama/ollama) is free, a cloud API costs what the provider charges.
-- **Maintained.** Pushed to in the last 12 months and not archived. The weekly check removes the rest (10 left out right now).
+- **Maintained.** Pushed to in the last 12 months and not archived. The weekly check removes the rest (9 left out right now).
 - **Does the job of a paid tool.** Each section starts from something people pay for every month.
 - **Offline** means it can run fully on your computer with a local model, no account and no cloud.
 
@@ -344,4 +345,4 @@ Prices are the cheapest monthly individual plan when the section was added and c
 
 [CC0 1.0](LICENSE): this list is public domain. Each project keeps its own license.
 
-<p align="center"><sub>Last checked 2026-12-12. Independent list, not affiliated with any project or company.</sub></p>
+<p align="center"><sub>Last checked 2026-12-11. Independent list, not affiliated with any project or company.</sub></p>

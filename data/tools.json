@@ -11,8 +11,8 @@
      "repo": "open-webui/open-webui",
      "what": "ChatGPT-style web app for local and cloud models: chats, files, voice, web search",
      "local": true,
-     "stars": 160824,
-     "pushed_at": "2026-12-07",
+     "stars": 160826,
+     "pushed_at": "2026-12-11",
      "license": "",
      "archived": false
     },
@@ -20,7 +20,7 @@
      "repo": "LibreChat-AI/LibreChat",
      "what": "One chat app for every provider, with agents, plugins and multi-user login",
      "local": true,
-     "stars": 48116,
+     "stars": 48118,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -39,7 +39,7 @@
      "what": "Desktop app that runs models fully offline",
      "local": true,
      "stars": 46611,
-     "pushed_at": "2026-11-18",
+     "pushed_at": "2026-11-23",
      "license": "",
      "archived": false
     },
@@ -47,7 +47,7 @@
      "repo": "ollama/ollama",
      "what": "Run open models on your own computer with one command",
      "local": true,
-     "stars": 189949,
+     "stars": 189953,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -56,7 +56,7 @@
      "repo": "Mintplex-Labs/anything-llm",
      "what": "All-in-one desktop app: chat with your documents, agents, local models",
      "local": true,
-     "stars": 69109,
+     "stars": 69115,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -73,7 +73,7 @@
      "repo": "anomalyco/opencode",
      "what": "Terminal coding agent that works with any model, including local ones",
      "local": true,
-     "stars": 232494,
+     "stars": 232506,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -91,7 +91,7 @@
      "repo": "cline/cline",
      "what": "Autonomous coding agent inside VS Code",
      "local": true,
-     "stars": 72185,
+     "stars": 72186,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -109,7 +109,7 @@
      "repo": "Kilo-Org/kilocode",
      "what": "Open source coding agent for VS Code and JetBrains",
      "local": true,
-     "stars": 28282,
+     "stars": 28283,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -127,7 +127,7 @@
      "repo": "google-gemini/gemini-cli",
      "what": "Google's terminal agent with a free daily quota on a personal Google account",
      "local": false,
-     "stars": 109909,
+     "stars": 109910,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -144,8 +144,8 @@
      "repo": "continuedev/continue",
      "what": "Autocomplete and chat in VS Code and JetBrains with any model",
      "local": true,
-     "stars": 36654,
-     "pushed_at": "2026-07-21",
+     "stars": 36655,
+     "pushed_at": "2026-12-09",
      "license": "Apache-2.0",
      "archived": false
     },
@@ -170,7 +170,7 @@
      "repo": "OpenHands/OpenHands",
      "what": "Agent that takes a task, writes code, runs commands and opens pull requests",
      "local": true,
-     "stars": 95363,
+     "stars": 95365,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -180,7 +180,7 @@
      "what": "Research agent that fixes real GitHub issues on its own",
      "local": true,
      "stars": 20967,
-     "pushed_at": "2026-07-16",
+     "pushed_at": "2026-12-08",
      "license": "MIT",
      "archived": false
     }
@@ -205,7 +205,7 @@
      "repo": "dyad-sh/dyad",
      "what": "Local, private app builder that runs on your computer",
      "local": true,
-     "stars": 22579,
+     "stars": 22580,
      "pushed_at": "2026-12-10",
      "license": "",
      "archived": false
@@ -320,7 +320,7 @@
      "repo": "openclaw/openclaw",
      "what": "Personal assistant agent you run yourself and talk to from your chat apps",
      "local": true,
-     "stars": 396013,
+     "stars": 396016,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -330,7 +330,7 @@
      "what": "Open take on Manus: an agent that plans and runs multi-step tasks",
      "local": true,
      "stars": 59102,
-     "pushed_at": "2026-08-16",
+     "pushed_at": "2026-11-02",
      "license": "MIT",
      "archived": false
     },
@@ -355,8 +355,8 @@
      "repo": "browser-use/browser-use",
      "what": "Let any model click, type and browse websites for you",
      "local": true,
-     "stars": 123241,
-     "pushed_at": "2026-12-09",
+     "stars": 123243,
+     "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
     },
@@ -373,7 +373,7 @@
      "repo": "Skyvern-AI/skyvern",
      "what": "Automates browser workflows with vision and models",
      "local": true,
-     "stars": 23660,
+     "stars": 23659,
      "pushed_at": "2026-12-11",
      "license": "AGPL-3.0",
      "archived": false
@@ -400,7 +400,7 @@
      "repo": "n8n-io/n8n",
      "what": "Visual workflow automation with AI agents, self-host free",
      "local": true,
-     "stars": 213864,
+     "stars": 213868,
      "pushed_at": "2026-12-11",
      "license": "",
      "archived": false
@@ -409,7 +409,7 @@
      "repo": "activepieces/activepieces",
      "what": "Open Zapier alternative with hundreds of integrations",
      "local": true,
-     "stars": 26026,
+     "stars": 26028,
      "pushed_at": "2026-12-11",
      "license": "",
      "archived": false
@@ -427,7 +427,7 @@
      "repo": "FlowiseAI/Flowise",
      "what": "Drag-and-drop builder for AI agents",
      "local": true,
-     "stars": 55610,
+     "stars": 55612,
      "pushed_at": "2026-08-13",
      "license": "",
      "archived": true
@@ -436,8 +436,8 @@
      "repo": "langflow-ai/langflow",
      "what": "Visual builder for agents and AI workflows",
      "local": true,
-     "stars": 157243,
-     "pushed_at": null,
+     "stars": 157246,
+     "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
     }
@@ -453,7 +453,7 @@
      "repo": "lfnovo/open-notebook",
      "what": "Open NotebookLM: notes, sources, chat and podcast generation",
      "local": true,
-     "stars": 42748,
+     "stars": 42749,
      "pushed_at": "2026-12-08",
      "license": "MIT",
      "archived": false
@@ -471,7 +471,7 @@
      "repo": "khoj-ai/khoj",
      "what": "Your second brain: chat with your notes and documents, with agents",
      "local": true,
-     "stars": 38425,
+     "stars": 38427,
      "pushed_at": "2026-08-02",
      "license": "AGPL-3.0",
      "archived": false
@@ -480,8 +480,8 @@
      "repo": "zylon-ai/private-gpt",
      "what": "Ask questions about your documents, 100% offline",
      "local": true,
-     "stars": 57679,
-     "pushed_at": "2026-12-03",
+     "stars": 57678,
+     "pushed_at": "2026-12-08",
      "license": "Apache-2.0",
      "archived": false
     },
@@ -490,7 +490,7 @@
      "what": "Clean RAG app to chat with your files",
      "local": true,
      "stars": 25959,
-     "pushed_at": "2026-05-30",
+     "pushed_at": "2026-07-14",
      "license": "Apache-2.0",
      "archived": false
     }
@@ -506,7 +506,7 @@
      "repo": "openai/whisper",
      "what": "The speech recognition model behind most free transcription tools",
      "local": true,
-     "stars": 114540,
+     "stars": 114542,
      "pushed_at": "2026-08-31",
      "license": "MIT",
      "archived": false
@@ -515,7 +515,7 @@
      "repo": "ggml-org/whisper.cpp",
      "what": "Whisper running fast on any CPU, Mac or phone",
      "local": true,
-     "stars": 56113,
+     "stars": 56117,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -524,7 +524,7 @@
      "repo": "m-bain/whisperX",
      "what": "Whisper with word timestamps and who-said-what",
      "local": true,
-     "stars": 26687,
+     "stars": 26691,
      "pushed_at": "2026-11-21",
      "license": "BSD-2-Clause",
      "archived": false
@@ -533,8 +533,8 @@
      "repo": "Zackriya-Solutions/meetily",
      "what": "Meetily: private meeting notes with on-device transcription",
      "local": true,
-     "stars": 33435,
-     "pushed_at": "2026-11-14",
+     "stars": 33436,
+     "pushed_at": "2026-12-08",
      "license": "MIT",
      "archived": false
     },
@@ -559,7 +559,7 @@
      "repo": "resemble-ai/chatterbox",
      "what": "Natural text to speech with voice cloning and emotion control",
      "local": true,
-     "stars": 28670,
+     "stars": 28671,
      "pushed_at": "2026-11-04",
      "license": "MIT",
      "archived": false
@@ -568,7 +568,7 @@
      "repo": "hexgrad/kokoro",
      "what": "Small, fast, high-quality text to speech",
      "local": true,
-     "stars": 10740,
+     "stars": 10741,
      "pushed_at": "2025-08-06",
      "license": "Apache-2.0",
      "archived": false
@@ -594,7 +594,7 @@
      "repo": "Comfy-Org/ComfyUI",
      "what": "The most powerful node-based UI for image and video models",
      "local": true,
-     "stars": 150911,
+     "stars": 150912,
      "pushed_at": "2026-12-11",
      "license": "GPL-3.0",
      "archived": false
@@ -604,7 +604,7 @@
      "what": "Midjourney-like simplicity: type a prompt, get great images",
      "local": true,
      "stars": 54095,
-     "pushed_at": "2025-09-02",
+     "pushed_at": "2025-12-01",
      "license": "GPL-3.0",
      "archived": false
     },
@@ -612,7 +612,7 @@
      "repo": "invoke-ai/InvokeAI",
      "what": "Professional creative studio for image models",
      "local": true,
-     "stars": 29326,
+     "stars": 29327,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -622,7 +622,7 @@
      "what": "The classic Stable Diffusion web UI",
      "local": true,
      "stars": 165423,
-     "pushed_at": "2024-07-27",
+     "pushed_at": "2026-03-02",
      "license": "AGPL-3.0",
      "archived": false
     },
@@ -630,7 +630,7 @@
      "repo": "Acly/krita-ai-diffusion",
      "what": "AI image generation inside the Krita painting app",
      "local": true,
-     "stars": 11021,
+     "stars": 11022,
      "pushed_at": "2026-12-10",
      "license": "GPL-3.0",
      "archived": false
@@ -674,7 +674,7 @@
      "repo": "lllyasviel/FramePack",
      "what": "Long video generation on a laptop GPU",
      "local": true,
-     "stars": 17442,
+     "stars": 17443,
      "pushed_at": "2025-10-16",
      "license": "Apache-2.0",
      "archived": false
@@ -691,7 +691,7 @@
      "repo": "danielgatis/rembg",
      "what": "Remove image backgrounds in one command",
      "local": true,
-     "stars": 26109,
+     "stars": 26110,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -700,8 +700,8 @@
      "repo": "upscayl/upscayl",
      "what": "Desktop app that upscales images with AI",
      "local": true,
-     "stars": 54184,
-     "pushed_at": "2026-03-27",
+     "stars": 54186,
+     "pushed_at": "2026-12-11",
      "license": "AGPL-3.0",
      "archived": false
     },
@@ -726,7 +726,7 @@
      "repo": "presenton/presenton",
      "what": "Generate presentations from a prompt, runs locally",
      "local": true,
-     "stars": 12258,
+     "stars": 12259,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -752,8 +752,8 @@
      "repo": "Automattic/harper",
      "what": "Fast, private grammar checker that runs on your device",
      "local": true,
-     "stars": 18319,
-     "pushed_at": "2026-12-10",
+     "stars": 18320,
+     "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
     }
@@ -786,8 +786,8 @@
      "repo": "SillyTavern/SillyTavern",
      "what": "Power-user frontend for character chat with any model",
      "local": true,
-     "stars": 36659,
-     "pushed_at": "2026-11-19",
+     "stars": 36660,
+     "pushed_at": "2026-12-11",
      "license": "AGPL-3.0",
      "archived": false
     }
@@ -803,7 +803,7 @@
      "repo": "screenpipe/screenpipe",
      "what": "Records your screen and mic locally so AI can search your day",
      "local": true,
-     "stars": 22735,
+     "stars": 22737,
      "pushed_at": "2026-12-11",
      "license": "",
      "archived": false
@@ -820,7 +820,7 @@
      "repo": "crewAIInc/crewAI",
      "what": "Teams of role-playing agents that work together",
      "local": true,
-     "stars": 61743,
+     "stars": 61750,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -829,7 +829,7 @@
      "repo": "microsoft/autogen",
      "what": "Microsoft's framework for multi-agent apps",
      "local": true,
-     "stars": 61983,
+     "stars": 61985,
      "pushed_at": "2026-11-12",
      "license": "CC-BY-4.0",
      "archived": true
@@ -838,7 +838,7 @@
      "repo": "langchain-ai/langgraph",
      "what": "Build stateful agents as graphs",
      "local": true,
-     "stars": 46189,
+     "stars": 46194,
      "pushed_at": "2026-12-11",
      "license": "MIT",
      "archived": false
@@ -847,7 +847,7 @@
      "repo": "huggingface/smolagents",
      "what": "Tiny library for agents that think in code",
      "local": true,
-     "stars": 30774,
+     "stars": 30777,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -856,7 +856,7 @@
      "repo": "agno-agi/agno",
      "what": "Fast framework for agents with memory, knowledge and tools",
      "local": true,
-     "stars": 43462,
+     "stars": 43463,
      "pushed_at": "2026-12-11",
      "license": "Apache-2.0",
      "archived": false
@@ -865,7 +865,7 @@
      "repo": "letta-ai/letta",
      "what": "Agents with long-term memory (formerly MemGPT)",
      "local": true,
-     "stars": 25717,
+     "stars": 25718,
      "pushed_at": "2026-10-18",
      "license": "Apache-2.0",
      "archived": false
