@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Stop paying for AI. A receipt of AI subscriptions, every line crossed out, total now $0.00: 67 free, open source alternatives.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d10"/><stop offset="1" stop-color="#16161c"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#22c55e" stop-opacity="0.18"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.55"/></filter>
+  <style>
+    .h{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800;fill:#fff;letter-spacing:-3px}
+    .s{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#a1a1aa;font-size:26px}
+    .k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#71717a;font-size:20px}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#27272a;font-size:21px}
+    .strike{stroke:#ef4444;stroke-width:3;stroke-linecap:round}
+  </style>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#glow)"/>
+<text x="80" y="118" class="k">awesome-ai-agents-free</text>
+<text x="76" y="238" class="h" font-size="104">Stop paying</text>
+<text x="76" y="352" class="h" font-size="104">for AI.</text>
+<text x="80" y="420" class="s">67 free, open source alternatives to the</text>
+<text x="80" y="456" class="s">AI tools you pay for every month.</text>
+<rect x="80" y="500" width="440" height="56" rx="28" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.5"/>
+<text x="300" y="536" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#4ade80">runs on your computer · updated weekly</text>
+<g filter="url(#shadow)" transform="rotate(2 970 330)">
+  <path d="M760,40 H1180 V610 L1180,616 L780,604 L800,616 L820,604 L840,616 L860,604 L880,616 L900,604 L920,616 L940,604 L960,616 L980,604 L1000,616 L1020,604 L1040,616 L1060,604 L1080,616 L1100,604 L1120,616 L1140,604 L1160,616 L1180,604 L760,604 Z" fill="#fafaf7"/>
+  <text x="970" y="98" text-anchor="middle" class="m" font-weight="700" font-size="26">AI SUBSCRIPTIONS</text>
+  <text x="970" y="128" text-anchor="middle" class="m" font-size="17" fill="#71717a">billed to you, every month</text>
+  <line x1="790" y1="152" x2="1150" y2="152" stroke="#a1a1aa" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="800" y="192" class="m">ChatGPT Plus</text><text x="1140" y="192" class="m" text-anchor="end">$20.00</text><line x1="796" y1="185" x2="1144" y2="185" class="strike"/><text x="800" y="225" class="m">Cursor Pro</text><text x="1140" y="225" class="m" text-anchor="end">$20.00</text><line x1="796" y1="218" x2="1144" y2="218" class="strike"/><text x="800" y="258" class="m">Perplexity Pro</text><text x="1140" y="258" class="m" text-anchor="end">$20.00</text><line x1="796" y1="251" x2="1144" y2="251" class="strike"/><text x="800" y="291" class="m">Midjourney</text><text x="1140" y="291" class="m" text-anchor="end">$10.00</text><line x1="796" y1="284" x2="1144" y2="284" class="strike"/><text x="800" y="324" class="m">Zapier</text><text x="1140" y="324" class="m" text-anchor="end">$20.00</text><line x1="796" y1="317" x2="1144" y2="317" class="strike"/><text x="800" y="357" class="m">ElevenLabs</text><text x="1140" y="357" class="m" text-anchor="end">$5.00</text><line x1="796" y1="350" x2="1144" y2="350" class="strike"/><text x="800" y="390" class="m">Otter</text><text x="1140" y="390" class="m" text-anchor="end">$17.00</text><line x1="796" y1="383" x2="1144" y2="383" class="strike"/><text x="800" y="423" class="m">Lovable</text><text x="1140" y="423" class="m" text-anchor="end">$25.00</text><line x1="796" y1="416" x2="1144" y2="416" class="strike"/><text x="800" y="456" class="m">Devin</text><text x="1140" y="456" class="m" text-anchor="end">$20.00</text><line x1="796" y1="449" x2="1144" y2="449" class="strike"/>
+  <text x="800" y="489" class="m" fill="#71717a">+ 13 more</text>
+  <line x1="790" y1="511" x2="1150" y2="511" stroke="#a1a1aa" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="800" y="547" class="m" font-weight="700">TOTAL</text>
+  <text x="1140" y="547" class="m" font-weight="700" text-anchor="end">$292.00</text>
+  <line x1="1030" y1="540" x2="1144" y2="540" class="strike"/>
+  <text x="800" y="585" class="m" font-weight="800" font-size="26" fill="#16a34a">NOW</text>
+  <text x="1140" y="585" class="m" font-weight="800" font-size="30" fill="#16a34a" text-anchor="end">$0.00</text>
+</g>
+<g transform="rotate(-14 1010 300)">
+  <rect x="868" y="256" width="290" height="92" rx="10" fill="none" stroke="#16a34a" stroke-width="6" opacity="0.92"/>
+  <text x="1013" y="300" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="900" font-size="38" fill="#16a34a" opacity="0.92" letter-spacing="2">FREE</text>
+  <text x="1013" y="332" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="19" fill="#16a34a" opacity="0.92" letter-spacing="3">OPEN SOURCE</text>
+</g>
+</svg>
