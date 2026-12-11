@@ -23,7 +23,7 @@ API = "https://api.github.com/repos/"
 
 def fetch(repo, token=None):
     req = urllib.request.Request(API + repo, headers={"Accept": "application/vnd.github+json",
-                                                      "User-Agent": "awesome-ai-agents-free"})
+                                                      "User-Agent": "unsubscribe-list"})
     if token:
         req.add_header("Authorization", "Bearer " + token)
     for attempt in range(3):
