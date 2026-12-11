@@ -71,6 +71,12 @@ class Refresh(unittest.TestCase):
         self.assertEqual(a, {"repo": "new/name", "stars": 7, "pushed_at": "2026-12-01", "archived": False, "license": ""})
         self.assertIn("renamed", notes[0])
 
+    def test_last_commit_wins_over_pushed_at(self):
+        a = {"repo": "o/r"}
+        refresh.apply(a, {"full_name": "o/r", "stargazers_count": 1, "pushed_at": "2026-12-01T00:00:00Z",
+                          "archived": False, "license": None}, "2024-07-27")
+        self.assertEqual(a["pushed_at"], "2024-07-27")
+
     def test_gone(self):
         a = {"repo": "o/r"}
         refresh.apply(a, None)

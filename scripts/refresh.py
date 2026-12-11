@@ -21,8 +21,8 @@ DATA = ROOT / "data" / "tools.json"
 API = "https://api.github.com/repos/"
 
 
-def fetch(repo, token=None):
-    req = urllib.request.Request(API + repo, headers={"Accept": "application/vnd.github+json",
+def fetch(repo, token=None, path=""):
+    req = urllib.request.Request(API + repo + path, headers={"Accept": "application/vnd.github+json",
                                                       "User-Agent": "unsubscribe-list"})
     if token:
         req.add_header("Authorization", "Bearer " + token)
@@ -40,7 +40,15 @@ def fetch(repo, token=None):
     return None
 
 
-def apply(alt, info):
+def last_commit(repo, token=None):
+    """Date of the newest commit on the default branch (pushed_at also counts pushes to side branches)."""
+    commits = fetch(repo, token, "/commits?per_page=1")
+    if commits:
+        return commits[0]["commit"]["committer"]["date"][:10]
+    return None
+
+
+def apply(alt, info, last=None):
     """Copy the fields we show from an API answer into one entry. Returns a list of change notes."""
     notes = []
     if info is None:
@@ -53,7 +61,7 @@ def apply(alt, info):
         notes.append("%s renamed to %s" % (alt["repo"], info["full_name"]))
         alt["repo"] = info["full_name"]
     lic = (info.get("license") or {}).get("spdx_id") or ""
-    alt.update(stars=info["stargazers_count"], pushed_at=(info.get("pushed_at") or "")[:10],
+    alt.update(stars=info["stargazers_count"], pushed_at=last or (info.get("pushed_at") or "")[:10],
                archived=bool(info.get("archived")), license="" if lic == "NOASSERTION" else lic)
     return notes
 
@@ -65,7 +73,9 @@ def main():
     for group in data["groups"]:
         for alt in group["alts"]:
             try:
-                notes += apply(alt, fetch(alt["repo"], token))
+                info = fetch(alt["repo"], token)
+                last = last_commit(info["full_name"], token) if info else None
+                notes += apply(alt, info, last)
             except Exception as e:  # keep the old numbers for this one
                 errors += 1
                 print("error %s: %s" % (alt["repo"], e), file=sys.stderr)
