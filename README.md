@@ -3,10 +3,10 @@
   <img alt="Stop paying for AI. A receipt of AI subscriptions with every line crossed out: total now $0.00." src="assets/hero.svg" width="100%">
 </p>
 
-<h1 align="center">Awesome AI Agents: Free</h1>
+<h1 align="center">Unsubscribe</h1>
 
 <p align="center">
-  <b>Every paid AI tool has a free, open source alternative. Here are 67 of them, replacing $292/month of subscriptions.</b><br>
+  <b>Cancel your AI subscriptions. Every paid AI tool has a free, open source alternative. Here are 67 of them, replacing $292/month of subscriptions.</b><br>
   Chat, coding agents, AI search, deep research, browser agents, automation, transcription, voice, images and video. Most run on your own computer, offline.
 </p>
 
@@ -344,4 +344,4 @@ Prices are the cheapest monthly individual plan when the section was added and c
 
 [CC0 1.0](LICENSE): this list is public domain. Each project keeps its own license.
 
-<p align="center"><sub>Last checked 2026-12-11. Independent list, not affiliated with any project or company.</sub></p>
+<p align="center"><sub>Last checked 2026-12-12. Independent list, not affiliated with any project or company.</sub></p>

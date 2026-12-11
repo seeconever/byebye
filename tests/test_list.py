@@ -28,7 +28,7 @@ class Data(unittest.TestCase):
 
     def test_readme_is_up_to_date(self):
         # README.md must be what build.py makes from the data (run scripts/build.py after editing).
-        made = build.render(DATA, TEMPLATE).split("Last checked")[0]
+        made = build.render(DATA, TEMPLATE).split("Last checked")[0]  # the date line changes daily
         self.assertEqual((ROOT / "README.md").read_text(encoding="utf-8").split("Last checked")[0], made)
 
 
