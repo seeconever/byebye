@@ -3,10 +3,10 @@
   <img alt="Stop paying for AI. A receipt of AI subscriptions with every line crossed out: total now $0.00." src="assets/hero.svg" width="100%">
 </p>
 
-<h1 align="center">Unsubscribe</h1>
+<h1 align="center">Bye bye, AI subscriptions 👋</h1>
 
 <p align="center">
-  <b>Cancel your AI subscriptions. Every paid AI tool has a free, open source alternative. Here are {{TOTAL}} of them, replacing ${{SAVING}}/month of subscriptions.</b><br>
+  <b>Every paid AI tool has a free, open source alternative. Here are {{TOTAL}} of them, replacing ${{SAVING}}/month of subscriptions.</b><br>
   Chat, coding agents, AI search, deep research, browser agents, automation, transcription, voice, images and video. Most run on your own computer, offline.
 </p>
 
